@@ -17,6 +17,8 @@ python3 verify.py
 
 Allowing one model at a time changes the exact minimum: 54 → 35 on AIME and 273 → 185 on MMLU-Pro. [Read the general proof and exhaustive checks](selective/README.md). These are hindsight minima, not measured online savings.
 
+**Blind replication:** the unchanged greedy selector used 25% fewer scores on GSM8K and showed no savings on ARC. [Both results, the locked protocol, and reproduction commands](replication/README.md).
+
 ## What the verifier checks
 
 Three models are scored together on each revealed question. A certificate must show that one model strictly beats both rivals for every mix assigning each of the two categories 25–75% weight. Unseen scores may take any binary values. Early abstention can be cheap but does not count as a certificate.

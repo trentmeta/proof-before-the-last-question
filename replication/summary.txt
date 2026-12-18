@@ -1,0 +1,15 @@
+ARC winner: meta-llama/Meta-Llama-3-8B-Instruct
+  paired {'median': 348.0, 'min': 342, 'max': 351, 'actual_median': 348.0, 'certified': 24, 'wrong': 0}
+  round_robin {'median': 348.0, 'min': 342, 'max': 351, 'actual_median': 348.0, 'certified': 24, 'wrong': 0}
+  structural {'median': 348.0, 'min': 343, 'max': 353, 'actual_median': 348.0, 'certified': 24, 'wrong': 0}
+  greedy {'median': 349.0, 'min': 335, 'max': 353, 'actual_median': 349.0, 'certified': 24, 'wrong': 0}
+  adaptive {'median': 343.0, 'min': 328, 'max': 354, 'actual_median': 343.0, 'certified': 24, 'wrong': 0}
+  median saved: -0.29% paired seed counts: {'less': 12, 'more': 10, 'tie': 2} task passed: False
+GSM8K winner: meta-llama/Meta-Llama-3-8B-Instruct
+  paired {'median': 279.0, 'min': 273, 'max': 285, 'actual_median': 279.0, 'certified': 24, 'wrong': 0}
+  round_robin {'median': 279.0, 'min': 272, 'max': 285, 'actual_median': 279.0, 'certified': 24, 'wrong': 0}
+  structural {'median': 287.0, 'min': 281, 'max': 294, 'actual_median': 287.0, 'certified': 24, 'wrong': 0}
+  greedy {'median': 209.5, 'min': 199, 'max': 309, 'actual_median': 209.5, 'certified': 24, 'wrong': 0}
+  adaptive {'median': 215.5, 'min': 204, 'max': 298, 'actual_median': 215.5, 'certified': 24, 'wrong': 0}
+  median saved: 24.91% paired seed counts: {'less': 20, 'more': 4} task passed: True
+Both panels passed: False
