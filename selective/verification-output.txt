@@ -1,0 +1,5 @@
+AIME 2025 exact selective floor = 35 winner = CLAUDE-SONNET-4.5 (THINK)
+  winner ones: (13, 14) rival zeros: ((2, 2), (2, 2)) (other models in source order)
+MMLU-Pro subset exact selective floor = 185 winner = Meta-Llama-3-8B-Instruct
+  winner ones: (25, 32) rival zeros: ((15, 49), (15, 49)) (other models in source order)
+512 matrices; 19683 transcripts; 262144 completion checks; 1857 certifying transcripts. All exact floors match.

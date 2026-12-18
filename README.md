@@ -13,6 +13,10 @@ python3 verify.py
 | AIME 2025, 30 questions | 90 | 66 | 66 | 54 | 18.18% |
 | MMLU-Pro Biology/Business, 120 questions | 360 | 312 | 312 | 273 | 12.50% |
 
+## Extension: reveal only the scores you need
+
+Allowing one model at a time changes the exact minimum: 54 → 35 on AIME and 273 → 185 on MMLU-Pro. [Read the general proof and exhaustive checks](selective/README.md). These are hindsight minima, not measured online savings.
+
 ## What the verifier checks
 
 Three models are scored together on each revealed question. A certificate must show that one model strictly beats both rivals for every mix assigning each of the two categories 25–75% weight. Unseen scores may take any binary values. Early abstention can be cheap but does not count as a certificate.
