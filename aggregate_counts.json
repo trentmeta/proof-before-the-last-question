@@ -1,0 +1,90 @@
+[
+  {
+    "name": "AIME 2025",
+    "source": "https://huggingface.co/datasets/MathArena/aime_2025_outputs/blob/272ac8ddc22691ce0b7834d5c58882370b29876f/data/train-00000-of-00001.parquet",
+    "models": [
+      "CLAUDE-3.5-SONNET",
+      "CLAUDE-3.7-SONNET (THINK)",
+      "CLAUDE-SONNET-4.5 (THINK)"
+    ],
+    "winner_index": 2,
+    "baseline_median": 66,
+    "strata": [
+      {
+        "name": "AIME-I",
+        "population_patterns": {
+          "000": 2,
+          "001": 5,
+          "011": 7,
+          "111": 1
+        },
+        "witness_patterns": {
+          "001": 5,
+          "011": 5
+        }
+      },
+      {
+        "name": "AIME-II",
+        "population_patterns": {
+          "000": 1,
+          "001": 8,
+          "011": 6
+        },
+        "witness_patterns": {
+          "001": 8
+        }
+      }
+    ]
+  },
+  {
+    "name": "MMLU-Pro subset",
+    "source": "https://github.com/TIGER-AI-Lab/MMLU-Pro/tree/f418b116db00b065c2aea046518d8fcf74d39872/eval_results",
+    "models": [
+      "Llama-2-7b-hf",
+      "Meta-Llama-3-8B-Instruct",
+      "Mistral-7B-Instruct-v0.2"
+    ],
+    "winner_index": 1,
+    "baseline_median": 312,
+    "strata": [
+      {
+        "name": "biology",
+        "population_patterns": {
+          "000": 13,
+          "001": 1,
+          "010": 8,
+          "011": 11,
+          "100": 1,
+          "110": 3,
+          "111": 3
+        },
+        "witness_patterns": {
+          "000": 6,
+          "010": 8,
+          "011": 11,
+          "110": 3,
+          "111": 1
+        }
+      },
+      {
+        "name": "business",
+        "population_patterns": {
+          "000": 37,
+          "001": 9,
+          "010": 14,
+          "011": 3,
+          "100": 2,
+          "110": 5,
+          "111": 10
+        },
+        "witness_patterns": {
+          "000": 30,
+          "010": 14,
+          "011": 3,
+          "110": 5,
+          "111": 10
+        }
+      }
+    ]
+  }
+]

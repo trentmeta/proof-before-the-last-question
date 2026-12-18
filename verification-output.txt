@@ -1,0 +1,2 @@
+AIME 2025: exact floor 18 questions / 54 scores; witness [10, 8]; margins 2/15, 1/60; savings ceiling 18.18%
+MMLU-Pro subset: exact floor 91 questions / 273 scores; witness [29, 62]; margins 13/320, 1/320; savings ceiling 12.50%
